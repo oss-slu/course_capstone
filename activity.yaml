@@ -474,3 +474,17 @@ rubrics:
         # Empty: student-documented, on personal sites and project blogs, and
         # excluded from the midterm in any case.
         evidence: []
+# The assignments whose submission states feed the end-of-semester evaluation,
+# declared by the instructor 2026-12-13. Named rather than inferred: a course's
+# other assignments (checkpoints, iteration closes) are feedback, not
+# deliverables. `component` binds each to the developer rubric above.
+deliverables:
+  - assignment_id: 784260   # Working Software
+    component: delivery
+    role: developer
+  - assignment_id: 784257   # Excellence
+    component: excellence
+    role: developer
+  - assignment_id: 784273   # Team Presentation
+    component: demonstration
+    role: developer
